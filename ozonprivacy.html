@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>隐私政策 — Ozon选品助手</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 40px 24px;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    font-size: 15px;
+    line-height: 1.8;
+    color: #374151;
+    background: #ffffff;
+  }
+  h1 { font-size: 24px; font-weight: 700; color: #0a0c14; margin-bottom: 8px; }
+  h2 { font-size: 18px; font-weight: 600; color: #1e88e5; margin: 28px 0 10px; }
+  p { margin-bottom: 12px; }
+  ul { margin: 8px 0 12px 20px; }
+  li { margin-bottom: 4px; }
+  .header { border-bottom: 2px solid #e5e7eb; padding-bottom: 16px; margin-bottom: 24px; }
+  .date { font-size: 13px; color: #9ca3af; }
+  strong { color: #0a0c14; }
+  code { background: #f3f4f6; padding: 1px 5px; border-radius: 3px; font-size: 13px; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <h1>隐私政策</h1>
+  <p class="date">最后更新日期：2026年8月1日</p>
+</div>
+
+<p>Ozon选品助手（以下简称"本扩展"）尊重并保护用户的个人隐私。本隐私政策说明了本扩展如何收集、使用和保护您的信息。使用本扩展即表示您同意本政策所述的数据处理方式。</p>
+
+<h2>1. 我们收集的信息</h2>
+<p>本扩展坚持最小化数据收集原则，仅在功能所需的范围内访问数据：</p>
+<ul>
+  <li><strong>Ozon 登录凭证</strong>：读取您在 <code>seller.ozon.ru</code> 的登录 Cookie（<code>sc_company_id</code>），仅用于调用 Ozon 官方卖家 API 获取产品分析数据（销量、销售额、转化率、商品规格等）。该 Cookie 仅在您的浏览器本地使用，不会上传到除 Ozon 官方服务器之外的任何第三方。</li>
+  <li><strong>商品页面信息</strong>：解析您在 Ozon 商城（ozon.ru / ozon.kz / ozon.by）浏览的公开商品页面中嵌入的结构化数据（价格、商品属性），仅用于在当前页面展示分析卡片和利润计算结果。</li>
+  <li><strong>会员认证令牌</strong>：通过 <code>www.duoduoke.net</code> 提供的会员服务进行身份认证。认证后产生的 JWT 令牌存储在您的浏览器本地（<code>chrome.storage.local</code>），用于验证您的会员身份以解锁扩展功能。会员令牌不会发送给 Ozon 或其关联方。</li>
+  <li><strong>用户偏好设置</strong>：使用 Chrome 浏览器 <code>storage.local</code> API 在您的设备本地存储显示字段配置、已输入的采购成本/重量等数据、渠道偏好和汇率缓存。这些数据完全保留在您的设备上。</li>
+</ul>
+<p>本扩展<strong>不收集</strong>以下信息：个人身份信息（姓名、邮箱、手机号）、浏览历史记录、地理位置、设备指纹或其他可用于追踪用户身份的信息。</p>
+
+<h2>2. 信息的使用方式</h2>
+<p>所有数据处理遵循"本地优先、最小传输"原则：</p>
+<ul>
+  <li><strong>Ozon 卖家 API 调用</strong>：通过您的 Ozon 卖家登录态向 Ozon 官方服务器（<code>seller.ozon.ru</code>）发起 API 请求获取产品分析数据。本扩展作为请求代理，在您的浏览器已有标签页中执行，确保 Cookie 和 Origin 与您的登录会话一致。</li>
+  <li><strong>购物车重量查询</strong>：当您点击获取商品重量时，扩展会在您当前浏览的 Ozon 页面中临时操作购物车（添加目标商品 → 解析重量 → 清空购物车），以获取 Ozon 页面中嵌入的重量信息。整个过程在当前标签页中完成，不会修改您的实际购物车数据。</li>
+  <li><strong>会员认证</strong>：向 <code>www.duoduoke.net</code> 发送 JWT 令牌以验证会员身份和获取会员权益配置。该服务仅用于身份校验，不会获取您的 Ozon 账户信息或浏览数据。</li>
+  <li><strong>汇率数据</strong>：向公开汇率 API（<code>open.er-api.com</code>）发起请求获取 CNY/RUB 实时汇率，该请求不附带任何用户标识信息或 Cookie。</li>
+  <li><strong>利润计算</strong>：定价公式计算、运费档位匹配、佣金核算等所有业务逻辑完全在您的浏览器本地执行，不上传任何计算输入或结果到外部服务器。</li>
+</ul>
+
+<h2>3. 信息的共享与披露</h2>
+<p>本扩展<strong>不与任何第三方共享您的个人信息用于商业目的</strong>。数据仅在与以下服务进行必要通信时传输：</p>
+<ul>
+  <li>向 <code>seller.ozon.ru</code>（Ozon 官方卖家平台）发送 API 请求，受 <a href="https://docs.ozon.ru/common/pravovye-voprosy/privacy-policy/" target="_blank">Ozon 隐私政策</a>约束。</li>
+  <li>向 <code>www.duoduoke.net</code>（会员服务平台）发送身份认证请求。</li>
+  <li>向 <code>open.er-api.com</code>（公开汇率服务）发送不包含任何用户标识的汇率查询请求。</li>
+</ul>
+<p>除上述必要的功能通信外，本扩展<strong>不会</strong>：</p>
+<ul>
+  <li>向任何第三方出售、出租或交易您的数据。</li>
+  <li>将您的 Ozon 账户信息或浏览行为透露给第三方。</li>
+  <li>使用您的数据进行用户画像或自动化决策。</li>
+</ul>
+
+<h2>4. 数据安全</h2>
+<p>您的数据安全依赖于您的 Chrome 浏览器和操作系统自身的安全机制。本扩展采取以下措施保护您的数据：</p>
+<ul>
+  <li>所有本地数据仅存储在 Chrome 浏览器的 <code>storage.local</code> 和 <code>localStorage</code> 中，不会写入磁盘的其他位置。</li>
+  <li>网络请求仅发往功能必需的三个域名（Ozon 官方、会员服务、汇率 API），不连接任何其他服务器。</li>
+  <li>不使用 <code>eval()</code> 或动态代码执行，降低代码注入风险。</li>
+  <li>扩展代码通过 Chrome Web Store 审核流程发布，确保未包含恶意代码。</li>
+</ul>
+
+<h2>5. 用户权利与控制</h2>
+<p>您对自己的数据拥有完全的控制权：</p>
+<ul>
+  <li><strong>查看和修改设置</strong>：点击扩展图标打开弹窗，可随时调整数据分析字段的显示配置。</li>
+  <li><strong>退出会员登录</strong>：在扩展弹窗中点击"退出"按钮，将清除本地存储的会员令牌。</li>
+  <li><strong>清除所有扩展数据</strong>：在 Chrome 地址栏输入 <code>chrome://extensions</code>，找到本扩展 → "详细信息" → "清除数据"，或直接卸载扩展。</li>
+  <li><strong>停止使用</strong>：在 <code>chrome://extensions</code> 中禁用或卸载本扩展即可立即停止所有数据处理。</li>
+</ul>
+
+<h2>6. 第三方服务说明</h2>
+<p>本扩展依赖以下第三方服务实现核心功能：</p>
+<table style="width:100%; border-collapse:collapse; margin:12px 0; font-size:14px;">
+  <tr style="background:#f9fafb;">
+    <th style="padding:8px 12px; text-align:left; border:1px solid #e5e7eb;">服务方</th>
+    <th style="padding:8px 12px; text-align:left; border:1px solid #e5e7eb;">域名</th>
+    <th style="padding:8px 12px; text-align:left; border:1px solid #e5e7eb;">用途</th>
+    <th style="padding:8px 12px; text-align:left; border:1px solid #e5e7eb;">传输数据</th>
+  </tr>
+  <tr>
+    <td style="padding:8px 12px; border:1px solid #e5e7eb;">Ozon 官方</td>
+    <td style="padding:8px 12px; border:1px solid #e5e7eb;"><code>seller.ozon.ru</code><br><code>www.ozon.ru</code></td>
+    <td style="padding:8px 12px; border:1px solid #e5e7eb;">获取产品分析数据、商品详情、规格信息</td>
+    <td style="padding:8px 12px; border:1px solid #e5e7eb;">登录 Cookie、商品 SKU</td>
+  </tr>
+  <tr>
+    <td style="padding:8px 12px; border:1px solid #e5e7eb;">会员服务</td>
+    <td style="padding:8px 12px; border:1px solid #e5e7eb;"><code>www.duoduoke.net</code></td>
+    <td style="padding:8px 12px; border:1px solid #e5e7eb;">会员身份认证</td>
+    <td style="padding:8px 12px; border:1px solid #e5e7eb;">JWT 令牌</td>
+  </tr>
+  <tr>
+    <td style="padding:8px 12px; border:1px solid #e5e7eb;">公开汇率 API</td>
+    <td style="padding:8px 12px; border:1px solid #e5e7eb;"><code>open.er-api.com</code></td>
+    <td style="padding:8px 12px; border:1px solid #e5e7eb;">获取 CNY/RUB 实时汇率</td>
+    <td style="padding:8px 12px; border:1px solid #e5e7eb;">无用户标识数据</td>
+  </tr>
+</table>
+
+<h2>7. 儿童隐私</h2>
+<p>本扩展不面向 13 岁以下的儿童，我们不会故意收集儿童的个人信息。如发现儿童向我们提供了个人信息，请通过下方联系方式告知，我们将及时删除相关数据。</p>
+
+<h2>8. 政策更新</h2>
+<p>我们可能会不时更新本隐私政策以反映功能变更或法律要求。更新后的政策将随扩展的新版本一同发布，重大变更将通过扩展弹窗或 Chrome Web Store 页面进行通知。继续使用本扩展即表示您同意更新后的政策。</p>
+
+<h2>9. 联系我们</h2>
+<p>如对本隐私政策或数据处理有任何疑问、建议或投诉，请通过以下方式联系我们：</p>
+<ul>
+  <li><strong>Chrome Web Store</strong>：在扩展商店页面提交用户反馈</li>
+  <li><strong>会员平台</strong>：通过 duoduoke.net 平台的客服渠道联系开发者</li>
+</ul>
+<p>我们会在合理时间内回复您的请求。</p>
+
+</body>
+</html>
