@@ -1,0 +1,921 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="拼多多订单导出工具隐私政策">
+  <title>隐私政策｜拼多多订单导出工具</title>
+
+  <style>
+    :root {
+      --background: #f4efe9;
+      --paper: #fffaf5;
+      --paper-strong: #ffffff;
+      --text: #2d211e;
+      --muted: #71635e;
+      --red: #df3026;
+      --red-dark: #b9231b;
+      --red-soft: #fff0eb;
+      --border: #e6d8cf;
+      --shadow: 0 24px 70px rgba(64, 38, 28, 0.12);
+      --radius: 24px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      color: var(--text);
+      background:
+        radial-gradient(circle at 8% 8%, rgba(223, 48, 38, 0.09), transparent 26rem),
+        radial-gradient(circle at 92% 25%, rgba(145, 94, 66, 0.08), transparent 30rem),
+        var(--background);
+      font-family:
+        "Microsoft YaHei UI",
+        "Microsoft YaHei",
+        "PingFang SC",
+        "Noto Sans CJK SC",
+        sans-serif;
+      font-size: 16px;
+      line-height: 1.8;
+    }
+
+    a {
+      color: var(--red-dark);
+      font-weight: 600;
+      text-underline-offset: 4px;
+    }
+
+    a:hover {
+      color: var(--red);
+    }
+
+    a:focus-visible {
+      outline: 3px solid rgba(223, 48, 38, 0.3);
+      outline-offset: 4px;
+      border-radius: 4px;
+    }
+
+    .page {
+      width: min(1120px, calc(100% - 40px));
+      margin: 44px auto;
+    }
+
+    .hero {
+      position: relative;
+      overflow: hidden;
+      padding: 58px;
+      color: #fff;
+      background: var(--text);
+      border-radius: 32px;
+      box-shadow: var(--shadow);
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      top: -130px;
+      right: -100px;
+      width: 390px;
+      height: 390px;
+      border: 70px solid rgba(223, 48, 38, 0.9);
+      border-radius: 50%;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      right: 110px;
+      bottom: -140px;
+      width: 280px;
+      height: 280px;
+      background: rgba(255, 250, 245, 0.07);
+      border-radius: 42% 58% 68% 32%;
+      transform: rotate(24deg);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      max-width: 720px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 34px;
+    }
+
+    .brand-icon {
+      position: relative;
+      width: 52px;
+      height: 52px;
+      flex: 0 0 auto;
+      background: var(--red);
+      border: 2px solid rgba(255, 255, 255, 0.3);
+      border-radius: 15px;
+      box-shadow: 0 10px 30px rgba(223, 48, 38, 0.35);
+    }
+
+    .brand-icon::before {
+      content: "";
+      position: absolute;
+      inset: 12px 14px;
+      border: 3px solid #fff;
+      border-radius: 3px;
+    }
+
+    .brand-icon::after {
+      content: "↓";
+      position: absolute;
+      right: 5px;
+      bottom: 2px;
+      width: 22px;
+      height: 22px;
+      color: var(--red);
+      background: #fff;
+      border-radius: 50%;
+      font-size: 16px;
+      font-weight: 900;
+      line-height: 22px;
+      text-align: center;
+    }
+
+    .brand-name {
+      margin: 0;
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      margin: 0 0 15px;
+      padding: 6px 13px;
+      color: #ffd8d4;
+      background: rgba(223, 48, 38, 0.16);
+      border: 1px solid rgba(255, 118, 106, 0.35);
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(34px, 5vw, 58px);
+      line-height: 1.18;
+      letter-spacing: -0.04em;
+    }
+
+    .hero-description {
+      max-width: 650px;
+      margin: 22px 0 0;
+      color: #dfd4cf;
+      font-size: 18px;
+    }
+
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 26px;
+      margin-top: 32px;
+      color: #baaaa4;
+      font-size: 14px;
+    }
+
+    .privacy-promise {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1px;
+      overflow: hidden;
+      margin: -1px 28px 0;
+      background: var(--border);
+      border: 1px solid var(--border);
+      border-top: 0;
+      border-radius: 0 0 22px 22px;
+      box-shadow: 0 18px 45px rgba(64, 38, 28, 0.08);
+    }
+
+    .promise-item {
+      padding: 25px 22px;
+      background: var(--paper-strong);
+      text-align: center;
+    }
+
+    .promise-item strong {
+      display: block;
+      margin-bottom: 4px;
+      font-size: 17px;
+    }
+
+    .promise-item span {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .layout {
+      display: grid;
+      grid-template-columns: 230px minmax(0, 1fr);
+      gap: 30px;
+      margin-top: 40px;
+      align-items: start;
+    }
+
+    .toc {
+      position: sticky;
+      top: 24px;
+      padding: 24px;
+      background: rgba(255, 250, 245, 0.88);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      box-shadow: 0 14px 35px rgba(64, 38, 28, 0.06);
+      backdrop-filter: blur(12px);
+    }
+
+    .toc-title {
+      margin: 0 0 12px;
+      font-size: 14px;
+      letter-spacing: 0.08em;
+    }
+
+    .toc ol {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .toc li + li {
+      margin-top: 3px;
+    }
+
+    .toc a {
+      display: block;
+      padding: 7px 10px;
+      color: var(--muted);
+      border-radius: 9px;
+      font-size: 14px;
+      font-weight: 500;
+      text-decoration: none;
+    }
+
+    .toc a:hover {
+      color: var(--red-dark);
+      background: var(--red-soft);
+    }
+
+    .content {
+      min-width: 0;
+    }
+
+    .notice {
+      margin-bottom: 22px;
+      padding: 24px 26px;
+      background: var(--red-soft);
+      border: 1px solid #f1c5bc;
+      border-left: 5px solid var(--red);
+      border-radius: 16px;
+    }
+
+    .notice strong {
+      display: block;
+      margin-bottom: 4px;
+      font-size: 18px;
+    }
+
+    section {
+      margin-bottom: 18px;
+      padding: 34px 38px;
+      background: var(--paper);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: 0 14px 42px rgba(64, 38, 28, 0.055);
+      scroll-margin-top: 24px;
+    }
+
+    h2 {
+      display: flex;
+      align-items: center;
+      gap: 13px;
+      margin: 0 0 18px;
+      font-size: 23px;
+      line-height: 1.35;
+    }
+
+    .section-number {
+      display: inline-grid;
+      width: 34px;
+      height: 34px;
+      flex: 0 0 auto;
+      place-items: center;
+      color: #fff;
+      background: var(--red);
+      border-radius: 10px;
+      font-size: 14px;
+    }
+
+    h3 {
+      margin: 24px 0 8px;
+      font-size: 17px;
+    }
+
+    p {
+      margin: 10px 0;
+      color: #574b46;
+    }
+
+    ul {
+      margin: 12px 0;
+      padding-left: 1.25em;
+      color: #574b46;
+    }
+
+    li + li {
+      margin-top: 8px;
+    }
+
+    .permission-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 20px;
+    }
+
+    .permission {
+      padding: 20px;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 15px;
+    }
+
+    .permission code {
+      display: inline-block;
+      margin-bottom: 8px;
+      padding: 3px 9px;
+      color: var(--red-dark);
+      background: var(--red-soft);
+      border-radius: 7px;
+      font-family: Consolas, "Courier New", monospace;
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .permission p {
+      margin: 0;
+      font-size: 14px;
+      line-height: 1.7;
+    }
+
+    .domain {
+      overflow-wrap: anywhere;
+    }
+
+    .contact-box {
+      margin-top: 20px;
+      padding: 23px;
+      background: var(--text);
+      border-radius: 16px;
+      color: #fff;
+    }
+
+    .contact-box p {
+      margin: 5px 0;
+      color: #d8ccc7;
+    }
+
+    .contact-box a {
+      color: #ff9d94;
+    }
+
+    footer {
+      padding: 28px 20px 10px;
+      color: var(--muted);
+      text-align: center;
+      font-size: 13px;
+    }
+
+    @media (max-width: 840px) {
+      .page {
+        width: min(100% - 24px, 760px);
+        margin: 12px auto 28px;
+      }
+
+      .hero {
+        padding: 38px 28px;
+        border-radius: 24px;
+      }
+
+      .hero::before {
+        opacity: 0.55;
+      }
+
+      .privacy-promise {
+        grid-template-columns: 1fr;
+        margin: -1px 14px 0;
+      }
+
+      .layout {
+        display: block;
+        margin-top: 24px;
+      }
+
+      .toc {
+        position: static;
+        margin-bottom: 18px;
+      }
+
+      .toc ol {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 5px;
+      }
+
+      .toc li + li {
+        margin-top: 0;
+      }
+    }
+
+    @media (max-width: 600px) {
+      body {
+        font-size: 15px;
+      }
+
+      .hero {
+        padding: 30px 22px;
+      }
+
+      .brand {
+        margin-bottom: 26px;
+      }
+
+      .hero-description {
+        font-size: 16px;
+      }
+
+      .meta {
+        display: block;
+      }
+
+      .meta span {
+        display: block;
+      }
+
+      section {
+        padding: 26px 21px;
+        border-radius: 19px;
+      }
+
+      h2 {
+        align-items: flex-start;
+        font-size: 20px;
+      }
+
+      .permission-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media print {
+      body {
+        background: #fff;
+      }
+
+      .page {
+        width: 100%;
+        margin: 0;
+      }
+
+      .hero,
+      section,
+      .toc,
+      .privacy-promise {
+        box-shadow: none;
+      }
+
+      .toc {
+        display: none;
+      }
+
+      .layout {
+        display: block;
+      }
+
+      section {
+        break-inside: avoid;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="page">
+    <header class="hero">
+      <div class="hero-content">
+        <div class="brand">
+          <span class="brand-icon" aria-hidden="true"></span>
+          <p class="brand-name">拼多多订单导出工具</p>
+        </div>
+
+        <p class="eyebrow">Privacy Policy</p>
+        <h1>隐私政策</h1>
+
+        <p class="hero-description">
+          我们重视您的隐私。本政策用于说明拼多多订单导出工具会处理哪些数据、
+          为什么需要相关浏览器权限，以及您可以如何管理自己的数据。
+        </p>
+
+        <div class="meta">
+          <span>生效日期：2026年8月31日</span>
+          <span>最近更新：2026年8月31日</span>
+        </div>
+      </div>
+    </header>
+
+    <div class="privacy-promise" aria-label="主要隐私承诺">
+      <div class="promise-item">
+        <strong>本机处理</strong>
+        <span>订单数据在用户设备上整理</span>
+      </div>
+      <div class="promise-item">
+        <strong>不出售数据</strong>
+        <span>不用于广告投放或用户画像</span>
+      </div>
+      <div class="promise-item">
+        <strong>用户主动触发</strong>
+        <span>仅在用户操作导出时读取订单</span>
+      </div>
+    </div>
+
+    <div class="layout">
+      <nav class="toc" aria-label="隐私政策目录">
+        <p class="toc-title">政策目录</p>
+        <ol>
+          <li><a href="#scope">适用范围</a></li>
+          <li><a href="#purpose">产品用途</a></li>
+          <li><a href="#data">处理的数据</a></li>
+          <li><a href="#permissions">权限说明</a></li>
+          <li><a href="#storage">保存期限</a></li>
+          <li><a href="#sharing">共享与披露</a></li>
+          <li><a href="#rights">用户权利</a></li>
+          <li><a href="#security">数据安全</a></li>
+          <li><a href="#children">儿童隐私</a></li>
+          <li><a href="#changes">政策更新</a></li>
+          <li><a href="#contact">联系我们</a></li>
+        </ol>
+      </nav>
+
+      <main class="content">
+        <aside class="notice">
+          <strong>重要说明</strong>
+          订单数据不会上传至多多开票助手服务器，不会被出售，也不会用于广告投放、
+          跨网站追踪或建立用户画像。
+        </aside>
+
+        <section id="scope">
+          <h2>
+            <span class="section-number">01</span>
+            适用范围
+          </h2>
+
+          <p>
+            本隐私政策适用于“拼多多订单导出工具”浏览器扩展。该扩展由多多开票助手提供，
+            是一款独立第三方效率工具，与拼多多官方无关。
+          </p>
+
+          <p>
+            使用本扩展即表示您已经阅读并了解本政策所述的数据处理方式。
+            如果您不同意本政策，请停止使用并卸载本扩展。
+          </p>
+        </section>
+
+        <section id="purpose">
+          <h2>
+            <span class="section-number">02</span>
+            产品的单一用途
+          </h2>
+
+          <p>
+            本扩展的单一用途，是帮助用户读取当前登录账号有权查看的拼多多买家订单，
+            按指定日期范围筛选和整理订单，并导出为 Excel 可打开的 CSV 表格。
+          </p>
+
+          <p>
+            用户可以选择需要导出的字段及排列顺序，并根据实际需要使用快速导出或完整导出。
+            扩展不会将所申请的权限用于与订单导出无关的功能。
+          </p>
+        </section>
+
+        <section id="data">
+          <h2>
+            <span class="section-number">03</span>
+            我们处理的数据
+          </h2>
+
+          <h3>3.1 拼多多订单数据</h3>
+          <p>
+            当您主动发起导出时，扩展会读取当前拼多多账号有权查看的订单列表及可获取的订单详情，
+            例如订单编号、下单时间、商品信息、店铺信息、金额、收货信息、物流状态及售后状态等。
+          </p>
+          <p>
+            实际能够获取的字段取决于拼多多页面和接口当时向当前账号提供的数据。
+          </p>
+
+          <h3>3.2 拼多多登录会话信息</h3>
+          <p>
+            扩展会读取拼多多网站的必要 Cookie，用于判断当前账号是否已经登录，
+            并在您主动发起导出时，以当前登录账号的身份请求该账号有权访问的订单数据。
+            扩展不会要求您在插件中输入拼多多账号或密码。
+          </p>
+
+          <h3>3.3 多多开票助手会员登录状态</h3>
+          <p>
+            扩展会读取 <span class="domain">duoduoke.net</span> 域名下必要的会员登录 Cookie，
+            仅用于判断多多开票助手会员登录状态。用户主动点击“退出账号”时，
+            扩展会删除对应的会员登录 Cookie。
+          </p>
+          <p>
+            会员登录凭据不会写入导出的订单表格。
+          </p>
+
+          <h3>3.4 本地设置</h3>
+          <p>
+            扩展会在浏览器本地保存用户选择的导出字段、字段顺序、面板位置和折叠状态等设置，
+            以便下次使用时恢复用户偏好。
+          </p>
+
+          <h3>3.5 技术与故障信息</h3>
+          <p>
+            本扩展不会主动建立独立的广告追踪或用户画像系统。
+            当操作失败时，浏览器或目标网站可能产生本地错误信息，用于提示登录失效、
+            网络异常或数据读取失败。
+          </p>
+        </section>
+
+        <section id="permissions">
+          <h2>
+            <span class="section-number">04</span>
+            浏览器权限说明
+          </h2>
+
+          <p>
+            为实现订单导出功能，扩展会申请以下 Chrome 浏览器权限。
+            每项权限均限定在完成扩展功能所需的范围内。
+          </p>
+
+          <div class="permission-grid">
+            <article class="permission">
+              <code>cookies</code>
+              <p>
+                用于读取拼多多登录会话以及多多开票助手会员登录状态；
+                用户主动退出会员账号时，用于删除对应的会员登录 Cookie。
+              </p>
+            </article>
+
+            <article class="permission">
+              <code>storage</code>
+              <p>
+                用于保存导出字段、字段顺序、面板状态等本地设置，
+                并临时缓存当前浏览器会话中已经读取的订单数据。
+              </p>
+            </article>
+
+            <article class="permission">
+              <code>tabs</code>
+              <p>
+                用于打开拼多多订单页、会员登录页和官网，
+                并定位已经打开的拼多多订单页面以同步导出任务进度。
+                扩展不会记录用户其他网站的浏览历史。
+              </p>
+            </article>
+
+            <article class="permission">
+              <code>downloads</code>
+              <p>
+                当用户主动点击导出后，用于将整理完成的 CSV 表格保存到用户设备。
+                扩展不会自动下载与订单导出无关的文件。
+              </p>
+            </article>
+
+            <article class="permission">
+              <code>mobile.yangkeduo.com</code>
+              <p>
+                用于判断拼多多买家账号的登录状态，以及在用户主动操作时读取订单列表和订单详情。
+              </p>
+            </article>
+
+            <article class="permission">
+              <code>www.duoduoke.net</code>
+              <p>
+                用于检测多多开票助手会员登录状态、退出会员账号，
+                以及打开登录页面、产品介绍页面和隐私政策页面。
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section id="storage">
+          <h2>
+            <span class="section-number">05</span>
+            数据存储与保留期限
+          </h2>
+
+          <h3>5.1 订单数据</h3>
+          <p>
+            订单数据主要在您的浏览器扩展环境中处理。为了减少重复请求，
+            已读取的订单列表和详情可能暂时保存在 Chrome 扩展会话存储中。
+            浏览器完全关闭后，该会话缓存会失效并由浏览器清除。
+          </p>
+
+          <h3>5.2 用户设置</h3>
+          <p>
+            导出字段、字段顺序、面板位置和折叠状态等偏好设置可能保存在 Chrome 本地存储中，
+            直至用户主动清除扩展数据或卸载扩展。
+          </p>
+
+          <h3>5.3 导出的文件</h3>
+          <p>
+            导出的 CSV 文件保存在用户选择的本机位置。
+            文件导出后由用户自行管理，本扩展不会远程删除或修改已经下载的文件。
+          </p>
+
+          <h3>5.4 如何删除扩展数据</h3>
+          <p>
+            您可以在 Chrome 的“管理扩展程序”页面中找到本扩展并将其删除，
+            浏览器将同时清理该扩展保存的本地数据。您也可以完全关闭浏览器，
+            清除当前浏览器会话中的临时订单缓存。
+          </p>
+        </section>
+
+        <section id="sharing">
+          <h2>
+            <span class="section-number">06</span>
+            数据共享、出售与披露
+          </h2>
+
+          <p>我们不会：</p>
+
+          <ul>
+            <li>出售、出租或交换您的订单数据；</li>
+            <li>将订单数据用于个性化广告或用户画像；</li>
+            <li>将订单数据上传至多多开票助手服务器进行长期保存；</li>
+            <li>向无关第三方提供您的 Cookie、订单内容或导出文件；</li>
+            <li>使用扩展权限追踪您在其他网站的浏览活动。</li>
+          </ul>
+
+          <p>
+            扩展在执行用户主动发起的订单读取时，需要直接与拼多多网站通信；
+            在验证会员登录状态时，需要与多多开票助手网站通信。
+            这些通信仅用于完成对应功能。
+          </p>
+
+          <p>
+            如果法律法规、司法机关或有权监管机构依法要求披露相关信息，
+            我们可能在法律规定的必要范围内进行处理。
+          </p>
+        </section>
+
+        <section id="rights">
+          <h2>
+            <span class="section-number">07</span>
+            用户权利与选择
+          </h2>
+
+          <p>您可以随时：</p>
+
+          <ul>
+            <li>选择是否使用快速导出或完整导出；</li>
+            <li>选择导出的日期范围、字段及字段顺序；</li>
+            <li>暂停、继续或提前结束完整导出任务；</li>
+            <li>删除已经保存到本机的 CSV 文件；</li>
+            <li>退出多多开票助手会员账号；</li>
+            <li>卸载扩展并清除扩展保存的本地数据；</li>
+            <li>停止使用本扩展。</li>
+          </ul>
+
+          <p>
+            如果您对个人信息处理有疑问，或者希望咨询数据访问、更正或删除事宜，
+            可以通过本政策底部的邮箱联系我们。
+          </p>
+        </section>
+
+        <section id="security">
+          <h2>
+            <span class="section-number">08</span>
+            数据安全
+          </h2>
+
+          <p>
+            我们采取与扩展功能和数据范围相适应的措施，尽量减少数据被误用、
+            未经授权访问或意外泄露的风险，包括限制网站访问范围、
+            使用浏览器扩展隔离存储及减少不必要的数据保留。
+          </p>
+
+          <p>
+            但任何软件、设备或网络传输方式都无法保证绝对安全。
+            请妥善保护您的浏览器账号、拼多多账号以及导出的订单文件，
+            不要将包含个人信息的表格提供给无关人员。
+          </p>
+        </section>
+
+        <section id="third-party">
+          <h2>
+            <span class="section-number">09</span>
+            第三方网站和服务
+          </h2>
+
+          <p>
+            本扩展需要在拼多多网页环境中运行，并可能提供前往多多开票助手官网、
+            登录页面或产品页面的链接。第三方网站的数据处理行为适用其各自的隐私政策和服务条款，
+            本政策不替代第三方网站的隐私声明。
+          </p>
+        </section>
+
+        <section id="children">
+          <h2>
+            <span class="section-number">10</span>
+            儿童隐私
+          </h2>
+
+          <p>
+            本扩展面向具有订单管理和数据导出需求的成年人，不以儿童为目标，
+            也不会有意收集儿童个人信息。
+          </p>
+
+          <p>
+            如果您认为儿童在未经监护人同意的情况下向我们提供了个人信息，
+            请通过本政策公布的联系方式与我们沟通。
+          </p>
+        </section>
+
+        <section id="changes">
+          <h2>
+            <span class="section-number">11</span>
+            隐私政策更新
+          </h2>
+
+          <p>
+            当扩展功能、浏览器权限或数据处理方式发生重要变化时，
+            我们可能更新本隐私政策，并在本页面修改“最近更新”日期。
+          </p>
+
+          <p>
+            如果相关变化会对用户权利产生重大影响，我们会通过适当方式进行提示。
+            建议您在扩展更新后重新查看本政策。
+          </p>
+        </section>
+
+        <section id="contact">
+          <h2>
+            <span class="section-number">12</span>
+            联系我们
+          </h2>
+
+          <p>
+            如果您对本隐私政策、扩展权限或数据处理方式有任何问题，
+            可以通过以下方式联系我们：
+          </p>
+
+          <div class="contact-box">
+            <p>
+              联系邮箱：
+              <a href="mailto:wdyllff@gmail.com">wdyllff@gmail.com</a>
+            </p>
+            <p>
+              多多开票助手官网：
+              <a
+                href="https://www.duoduoke.net/?f=dddc"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                https://www.duoduoke.net/
+              </a>
+            </p>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <footer>
+      <p>拼多多订单导出工具 · 独立第三方工具，与拼多多官方无关</p>
+      <p>© 2026 多多开票助手</p>
+    </footer>
+  </div>
+</body>
+</html>
